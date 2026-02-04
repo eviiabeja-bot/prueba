@@ -1,0 +1,8 @@
+
+{
+  "name": "Subjuntivo Master",
+  "description": "Domina el subjuntivo con IA: Tablas, ejercicios escritos y tutor de voz en tiempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
